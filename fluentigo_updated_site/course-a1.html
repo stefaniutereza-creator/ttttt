@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fluentigo — курс A1</title>
+  <meta name="description" content="Fluentigo — онлайн-школа мов. Курси A1–B2, групи та індивідуально. Обери вчителя своєї мрії." />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./mobile-fixes.css" />
+</head>
+<body>
+<header class="topbar">
+<div class="container topbar-row">
+<a aria-label="Fluentigo" class="brand" href="./index.html">
+<span class="brand-dot"></span>
+<span class="brand-name" id="siteName">Fluentigo</span>
+</a>
+<!-- Desktop: inline. Mobile: turns into a right-side drawer (see styles.css) -->
+<div aria-label="Меню" class="topbar-actions">
+<div class="drawer-top">
+<button aria-label="Закрыть меню" class="menu-close-btn" type="button">✕</button>
+</div>
+<nav aria-label="Навигация" class="nav">
+<a data-i18n="nav_languages" href="#languages">Языки</a>
+<a data-i18n="nav_about" href="#about">Кто мы?</a>
+<a data-i18n="nav_pricing" href="#pricing">Расценки</a>
+<a data-i18n="nav_contact" href="#contact">Контакты</a>
+</nav>
+<div aria-label="Выбор языка интерфейса" class="ui-switch">
+<button aria-pressed="true" class="ui-pill" id="uiRu" title="Русский" type="button">
+<span class="flag-mini"><img alt="RU" src="./assets/flags/ru.svg"/></span>
+<span>RU</span>
+</button>
+<button aria-pressed="false" class="ui-pill" id="uiUa" title="Українська" type="button">
+<span class="flag-mini"><img alt="UA" src="./assets/flags/ua.svg"/></span>
+<span>UA</span>
+</button>
+</div>
+</div>
+<button aria-expanded="false" aria-label="Открыть меню" class="menu-btn" type="button">
+<span></span>
+</button>
+</div>
+</header>
+
+<main>
+
+<section class="section" id="courseHero">
+  <div class="container">
+    <div class="section-head">
+      <h1 data-i18n="course_title">A1 — німецька з нуля</h1>
+      <p class="muted" data-i18n="course_subtitle">База для життя: представитися, запитати, купити, пояснити простими фразами.</p>
+    </div>
+
+    <div class="course-compare">
+      <div class="course-card">
+        <h3 data-i18n="std_title">Звичайний</h3>
+        <div class="price-row"><div class="price">5900 грн</div></div>
+        <div class="course-meta">
+          <span class="badge">10 <span data-i18n="weeks">тижнів</span></span>
+          <span class="badge">20 <span data-i18n="lessons">уроків</span></span>
+          <span class="badge">2 <span data-i18n="perweek">занять/тиж.</span></span>
+        </div>
+        <p class="muted tiny" style="margin-top:10px;" data-i18n="std_hint">Комфортний темп без перевантаження.</p>
+      </div>
+
+      <div class="course-card">
+        <h3 data-i18n="int_title">Інтенсив</h3>
+        <div class="price-row"><div class="price">6900 грн</div></div>
+        <div class="course-meta">
+          <span class="badge">6 <span data-i18n="weeks">тижнів</span></span>
+          <span class="badge">24 <span data-i18n="lessons">уроків</span></span>
+          <span class="badge">4 <span data-i18n="perweek">занять/тиж.</span></span>
+        </div>
+        <p class="muted tiny" style="margin-top:10px;" data-i18n="int_hint">Швидший прогрес та більше практики говоріння.</p>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="./index.html#contact" data-i18n="cta_enroll">Записатися на курс</a>
+      <a class="btn btn-secondary" href="#" data-manager-link="1" data-i18n="cta_manager">Зв’язатися з менеджером</a>
+    </div>
+    <p class="muted tiny" style="text-align:center; margin-top:10px;" data-i18n="cta_note">Наш менеджер зв'яжеться з вами в лічені хвилини.</p>
+
+    <div class="section-head" style="margin-top:28px;">
+      <h2 data-i18n="out_title">Що ти зможеш після курсу</h2>
+    </div>
+    <ul class="muted" id="outList">
+      <li>Розуміти та використовувати базові фрази</li><li>Розповідати про себе, сім’ю, роботу та плани</li><li>Орієнтуватися в місті: дорога, покупки, кафе</li><li>Писати короткі повідомлення та заповнювати прості форми</li>
+    </ul>
+
+    <div class="section-head" style="margin-top:18px;">
+      <h2 data-i18n="mod_title">Програма</h2>
+    </div>
+    <ul class="muted" id="modList">
+      <li>Алфавіт і вимова</li><li>Порядок слів</li><li>Артиклі та множина</li><li>Теперішній час</li><li>Модальні дієслова</li><li>Побутові діалоги</li>
+    </ul>
+
+    <div class="promo-card" style="margin-top:22px;">
+      <div>
+        <h3 class="promo-title" data-i18n="choose_teacher">Обери вчителя своєї мрії</h3>
+        <p class="muted" data-i18n="choose_teacher_sub">Ти можеш сам обрати репетитора — за досвідом, стилем і цілями.</p>
+      </div>
+      <div class="promo-actions">
+        <a class="btn btn-primary" href="./teachers.html" data-i18n="choose_teacher_btn">Перейти до викладачів</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+<div class="container footer-row">
+<div>
+<div class="muted" id="footerText"></div>
+<div class="footer-contacts" id="footerContacts"></div>
+</div>
+<span class="muted tiny">Fluentigo — Language School</span>
+</div>
+</footer>
+
+<script src="./mobile-nav.js"></script>
+<script>
+  const $ = (id)=>document.getElementById(id);
+  function qp(k){ const u=new URL(location.href); return u.searchParams.get(k); }
+  function getUI(){ return qp('ui') || localStorage.getItem('ui') || 'ru'; }
+  function setUI(ui){
+    localStorage.setItem('ui', ui);
+    const ruBtn = $('uiRu'); const uaBtn = $('uiUa');
+    if(ruBtn) ruBtn.setAttribute('aria-pressed', ui==='ru'?'true':'false');
+    if(uaBtn) uaBtn.setAttribute('aria-pressed', ui==='ua'?'true':'false');
+    document.documentElement.lang = ui==='ua' ? 'uk' : 'ru';
+    applyI18n(ui);
+    // update internal links with ui
+    document.querySelectorAll('a[data-keep-ui="1"]').forEach(a=>{
+      const url = new URL(a.getAttribute('href'), location.href);
+      url.searchParams.set('ui', ui);
+      a.setAttribute('href', url.pathname + '?' + url.searchParams.toString());
+    });
+  }
+
+  const I = {
+    ru: {
+      nav_languages:'Языки',nav_about:'Кто мы?',nav_why:'Почему мы?',nav_pricing:'Курсы',nav_contact:'Контакты',
+      btn_enroll:'Записаться на курсы',
+      courses_title:'Курсы и пакеты', courses_subtitle:'Выберите уровень — и сравните «Обычный» и «Интенсив».',
+      cta_enroll:'Записаться на курс', cta_manager:'Связаться с менеджером',
+      cta_note:'Наш менеджер свяжется с вами в считанные минуты.',
+      cta_more_courses:'Больше курсов и планов →',
+      
+      course_title:"A1 \u2014 \u043d\u0435\u043c\u0435\u0446\u043a\u0438\u0439 \u0441 \u043d\u0443\u043b\u044f",
+      course_subtitle:"\u0411\u0430\u0437\u0430 \u0434\u043b\u044f \u0436\u0438\u0437\u043d\u0438: \u043f\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u0438\u0442\u044c\u0441\u044f, \u0441\u043f\u0440\u043e\u0441\u0438\u0442\u044c, \u043a\u0443\u043f\u0438\u0442\u044c, \u043e\u0431\u044a\u044f\u0441\u043d\u0438\u0442\u044c \u043f\u0440\u043e\u0441\u0442\u044b\u043c\u0438 \u0444\u0440\u0430\u0437\u0430\u043c\u0438.",
+      std_title:'Обычный',
+      int_title:'Интенсив',
+      weeks:'недель', lessons:'уроков', perweek:'занятий/нед.',
+      std_hint:'Комфортный темп без перегрузки.',
+      int_hint:'Более быстрый прогресс и больше разговорной практики.',
+      out_title:'Что вы сможете после курса',
+      mod_title:'Программа',
+      choose_teacher:'Выбери учителя мечты',
+      choose_teacher_sub:'Вы можете сами выбрать репетитора — по опыту, стилю и целям.',
+      choose_teacher_btn:'Перейти к преподавателям'
+      
+    },
+    ua: {
+      nav_languages:'Мови',nav_about:'Хто ми?',nav_why:'Чому ми?',nav_pricing:'Курси',nav_contact:'Контакти',
+      btn_enroll:'Записатися на курси',
+      courses_title:'Курси та пакети', courses_subtitle:'Обери рівень — і порівняй «Звичайний» та «Інтенсив».',
+      cta_enroll:'Записатися на курс', cta_manager:'Зв’язатися з менеджером',
+      cta_note:'Наш менеджер зв\'яжеться з вами в лічені хвилини.',
+      cta_more_courses:'Більше курсів та планів →',
+      
+      course_title:"A1 \u2014 \u043d\u0456\u043c\u0435\u0446\u044c\u043a\u0430 \u0437 \u043d\u0443\u043b\u044f",
+      course_subtitle:"\u0411\u0430\u0437\u0430 \u0434\u043b\u044f \u0436\u0438\u0442\u0442\u044f: \u043f\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u0438\u0442\u0438\u0441\u044f, \u0437\u0430\u043f\u0438\u0442\u0430\u0442\u0438, \u043a\u0443\u043f\u0438\u0442\u0438, \u043f\u043e\u044f\u0441\u043d\u0438\u0442\u0438 \u043f\u0440\u043e\u0441\u0442\u0438\u043c\u0438 \u0444\u0440\u0430\u0437\u0430\u043c\u0438.",
+      std_title:'Звичайний',
+      int_title:'Інтенсив',
+      weeks:'тижнів', lessons:'уроків', perweek:'занять/тиж.',
+      std_hint:'Комфортний темп без перевантаження.',
+      int_hint:'Швидший прогрес та більше практики говоріння.',
+      out_title:'Що ти зможеш після курсу',
+      mod_title:'Програма',
+      choose_teacher:'Обери вчителя своєї мрії',
+      choose_teacher_sub:'Ти можеш сам обрати репетитора — за досвідом, стилем і цілями.',
+      choose_teacher_btn:'Перейти до викладачів'
+      
+    }
+  };
+
+  function applyI18n(ui){
+    // topbar labels
+    document.querySelectorAll('[data-i18n]').forEach(el=>{
+      const key = el.getAttribute('data-i18n');
+      if(I[ui] && I[ui][key]) el.textContent = I[ui][key];
+    });
+    // update title
+    document.title = ui==='ua' ? "Fluentigo \u2014 \u043a\u0443\u0440\u0441 A1" : "Fluentigo \u2014 \u043a\u0443\u0440\u0441 A1";
+  }
+
+  async function renderFooter(){
+    try {
+      const r = await fetch('./data.json');
+      const data = await r.json();
+      const ui = getUI();
+      const ft = $('footerText');
+      if(ft) ft.textContent = data.site?.footerText?.[ui] || data.site?.footerText?.ru || '';
+      const fc = $('footerContacts');
+      if(fc) {
+        fc.innerHTML='';
+        (data.contact?.links||[]).forEach(l=>{
+          const a=document.createElement('a');
+          a.href=l.url; a.textContent=l.label; a.target='_blank'; a.rel='noopener';
+          a.className='footer-link';
+          fc.appendChild(a);
+        });
+      }
+      // manager button hrefs
+      const tg = (data.contact?.links||[]).find(l=> (l.label||'').toLowerCase()==='telegram')?.url;
+      document.querySelectorAll('a[data-manager-link="1"]').forEach(a=>{ a.href=tg||'./index.html#contact'; a.target=tg?'_blank':'_self'; });
+    } catch(e){ console.error(e); }
+  }
+
+  document.addEventListener('click', (e)=>{
+    const t=e.target;
+    if(t && t.id==='uiRu'){ e.preventDefault(); setUI('ru'); }
+    if(t && t.id==='uiUa'){ e.preventDefault(); setUI('ua'); }
+  });
+
+  setUI(getUI());
+  renderFooter();
+</script>
+</body>
+</html>
